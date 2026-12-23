@@ -1,0 +1,5 @@
+FROM nginx
+RUN rm -rf /var/lib/apt/lists/*
+WORKDIR /usr/share/nginx/html
+COPY index.html .
+EXPOSE 80
